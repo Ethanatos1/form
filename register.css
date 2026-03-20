@@ -1,0 +1,130 @@
+body {
+    text-align: center;
+    background-color: #f2e3ff
+}
+
+h1 {
+    font-size: 55px;
+    color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.banner {
+    background-image: linear-gradient(to right, #9d00bb, #0000ff);
+    color: #000;
+    padding: 15px 32px;
+    display: block;
+}
+.box {
+    background-color: #fcc5ff;
+    border: 3px solid #000;
+    border-radius: 5px;
+    color: #000;
+    padding: 15px 32px;
+    display: inline-block;
+    font-size: 20px;
+    margin: auto;
+}
+
+label {
+    font-size: 20px;
+    color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #888  ;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 20px;
+    transition: 0.2s;
+}
+
+input[type="date"] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #888  ;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 0.2s;
+
+}
+
+input[type="date"]::placeholder {
+  color: #888;
+}
+
+input[type="text"]:hover, input[type="email"]:hover, input[type="password"]:hover, input[type="date"]:hover {
+    transform: scale(1.01);
+}
+
+input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus {
+    border: 2px solid #000;
+    outline: none;
+}
+
+input[type="checkbox"] {
+    margin: 10px;
+    transform: scale(1.5);
+    cursor: pointer;
+    transition: 0.2s
+}
+
+input[type="checkbox"]:hover {
+    transform: scale(1.7);
+}
+
+input[type="checkbox"]:checked {
+    accent-color: #9d00bb;
+}
+
+button[type="reset"] {
+    background-color: #ff8080;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #000000;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 8px 16px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button[type="reset"]:hover {
+    background-color: #ff0000;
+    color: #ffffff;
+}
+
+button[type="submit"] {
+    background-color: #a7ffb4;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #000000;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 8px 16px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button[type="submit"]:hover {
+    background-color: #00b26e;
+    color: #ffffff;
+}
