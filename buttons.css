@@ -1,0 +1,318 @@
+h1 {
+    font-size: 55px;
+    color: #000;
+}
+
+h2 {
+    font-size: 40px;
+    color: #000;
+}
+
+body {
+    text-align: center; 
+}
+
+.khan {
+    background-color: #30ffcf;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #000;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.khan:hover {
+    background-color: #00b26e;
+    border: 2px solid #000000
+}
+
+.canva {
+    background-color: #8000ff ;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.canva:hover {      
+    background-color: #d400ff;
+    border: 2px solid #000000   
+}
+
+.duolingo {
+    background-color: #00ff26 ;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #000000;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.duolingo:hover {      
+    background-color: #009f30;
+    border: 2px solid #000000   
+}
+
+.youtube {
+    background-color: #ff0000 ;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.youtube:hover {      
+    background-color: #a70000;
+    border: 2px solid #6c6c6c   
+}
+
+.wikipedia {
+    background-color: #dddddd ;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #000000;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.wikipedia:hover {      
+    background-color: #4a4a4a;
+    color: #ffffff; 
+}
+
+.nebula {
+    background-color: #00ddff ;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #000000;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.nebula:hover {      
+    background-color: #a7edff;
+    border: 2px solid #000000   
+}
+
+.netflix {
+    background-color: #bb0000 ;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.netflix:hover {      
+    background-color: #ff4f4f;
+    color: #000000;
+}
+
+.spotify {
+    background-color: #008800 ;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.spotify:hover {      
+    background-color: #56ff3f;
+    color: #000000;  
+}
+
+.twitch {
+    background-color: #9d00bb ;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.twitch:hover {      
+    background-color: #ff8af7;
+    color: #000000;
+}
+
+.disney {
+    background-color: #00545f ;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.disney:hover {      
+    background-color: #68d7ff;
+    border: 2px solid #000000   
+}
+
+.blender {
+    background-color: #ff8c00 ;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.blender:hover {      
+    background-color: #ffd94e;
+    color: #000000  
+}
+
+.adobe {
+    background-color: #ee0000 ;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.adobe:hover {      
+    background-color: #aa0000;
+    border: 2px solid #000000   
+}
+
+.autodesk {
+    background-color: #00d9ff ;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #000000;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.autodesk:hover {      
+    background-color: #0051ff;
+    color: #ffffff;
+}
+
+.edu_box {
+    background-color: #fffd99 ;
+    border: 6px solid #000;
+    border-radius: 20px;
+    color: #000000;
+    padding: 15px 40px;
+    text-align: left;
+    text-decoration: none;
+    display: block;
+    font-size: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+
+.ent_box {
+    background-color: #ffd0d0 ;
+    border: 6px solid #000;
+    border-radius: 20px;
+    color: #000000;
+    padding: 15px 40px;
+    text-align: left;
+    text-decoration: none;
+    display: block;
+    font-size: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+
+.cre_box {
+    background-color: #d4ffc5 ;
+    border: 6px solid #000;
+    border-radius: 20px;
+    color: #000000;
+    padding: 15px 40px;
+    text-align: left;
+    text-decoration: none;
+    display: block;
+    font-size: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
